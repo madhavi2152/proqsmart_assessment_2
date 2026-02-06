@@ -1,0 +1,133 @@
+.tree-table-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.tree-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tree-header {
+  background-color: #f8f9fa;
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #dee2e6;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.category-header {
+  min-width: 400px;
+}
+
+.tree-row {
+  border-bottom: 1px solid #e9ecef;
+  transition: background-color 0.2s;
+}
+
+.tree-row:hover {
+  background-color: #f8f9fa;
+}
+
+.tree-cell {
+  padding: 10px 16px;
+  vertical-align: middle;
+  color: #495057;
+}
+
+.category-cell {
+  width: 60%;
+}
+
+.tree-cell-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.expand-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 2px 4px;
+  font-size: 10px;
+  color: #6c757d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  transition: color 0.2s;
+}
+
+.expand-button:hover {
+  color: #495057;
+}
+
+.expand-button:focus {
+  outline: 2px solid #007bff;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.expand-spacer {
+  width: 16px;
+  display: inline-block;
+}
+
+.node-name {
+  flex: 1;
+  font-weight: 500;
+}
+
+.tree-row[data-type='category'] .node-name {
+  font-weight: 600;
+  color: #212529;
+}
+
+.tree-row[data-type='subCategory1'] .node-name {
+  font-weight: 500;
+  color: #495057;
+}
+
+.tree-row[data-type='subCategory2'] .node-name {
+  font-weight: 400;
+  color: #6c757d;
+}
+
+.tree-row[data-type='item'] .node-name {
+  font-weight: 400;
+  color: #6c757d;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .tree-table-container {
+    margin: 10px;
+    border-radius: 4px;
+  }
+
+  .tree-table {
+    font-size: 12px;
+  }
+
+  .tree-header,
+  .tree-cell {
+    padding: 8px 12px;
+  }
+
+  .category-header {
+    min-width: 250px;
+  }
+}
+
